@@ -1,0 +1,6 @@
+python-telegram-bot[webhooks]
+requests
+httpx
+uvicorn
+fpdf2
+python-docx
